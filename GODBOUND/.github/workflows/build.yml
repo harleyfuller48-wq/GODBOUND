@@ -1,4 +1,3 @@
-
 name: Build GODBOUND
 
 on:
@@ -43,3 +42,4 @@ jobs:
         with:
           name: GODBOUND-JAR
           path: ${{ env.BUILD_DIR }}/build/libs/*.jar
+
