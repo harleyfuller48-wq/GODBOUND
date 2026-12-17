@@ -1,0 +1,15 @@
+name: GODBOUND
+version: 1.0.0
+main: io.github.vorix.godbound.GodboundPlugin
+api-version: '1.21.11'
+author: V0R1X
+description: A divine-artifact progression and PvP mechanic for SMP servers.
+commands:
+  godbound:
+    description: Main GODBOUND command.
+    usage: /godbound
+    aliases: [gb]
+permissions:
+  godbound.admin:
+    description: Allows administration of GODBOUND.
+    default: op

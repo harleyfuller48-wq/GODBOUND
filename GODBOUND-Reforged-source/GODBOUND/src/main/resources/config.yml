@@ -1,0 +1,9 @@
+# GODBOUND configuration
+# Cooldowns are in seconds.
+ultimate-cooldown: 180
+ultimate-radius: 7.0
+# Altar locations and artifact registry are managed automatically.
+altars: []
+registry:
+  created: {}
+  owners: {}

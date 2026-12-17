@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:item/copper_ingot",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 2007
+      },
+      "model": "minecraft:item/godbound_forge"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:item/totem_of_undying",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1010
+      },
+      "model": "minecraft:item/godbound_phoenix"
+    }
+  ]
+}

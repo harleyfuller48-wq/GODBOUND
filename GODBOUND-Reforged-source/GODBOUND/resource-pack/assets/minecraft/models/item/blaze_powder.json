@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:item/blaze_powder",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 2010
+      },
+      "model": "minecraft:item/godbound_phoenix"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:item/blue_ice",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1009
+      },
+      "model": "minecraft:item/godbound_frost"
+    }
+  ]
+}

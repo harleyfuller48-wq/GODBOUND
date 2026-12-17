@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:item/lightning_rod",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1006
+      },
+      "model": "minecraft:item/godbound_tempest"
+    }
+  ]
+}

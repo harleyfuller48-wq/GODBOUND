@@ -1,0 +1,17 @@
+{
+  "parent": "minecraft:item/moss_block",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1003
+      },
+      "model": "minecraft:item/godbound_verdant"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2003
+      },
+      "model": "minecraft:item/godbound_verdant"
+    }
+  ]
+}

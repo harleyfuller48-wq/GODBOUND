@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:item/amethyst_shard",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 3001
+      },
+      "model": "minecraft:item/godbound_essence"
+    }
+  ]
+}

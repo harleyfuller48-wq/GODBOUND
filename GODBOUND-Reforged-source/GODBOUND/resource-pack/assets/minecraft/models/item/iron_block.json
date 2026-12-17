@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:item/iron_block",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 2005
+      },
+      "model": "minecraft:item/godbound_aegis"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:item/phantom_membrane",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 2006
+      },
+      "model": "minecraft:item/godbound_tempest"
+    }
+  ]
+}

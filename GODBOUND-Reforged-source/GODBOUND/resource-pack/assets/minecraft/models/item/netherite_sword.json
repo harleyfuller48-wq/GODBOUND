@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:item/netherite_sword",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1011
+      },
+      "model": "minecraft:item/godbound_untitled"
+    }
+  ]
+}

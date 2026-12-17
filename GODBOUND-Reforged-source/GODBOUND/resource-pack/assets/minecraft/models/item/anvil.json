@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:item/anvil",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1007
+      },
+      "model": "minecraft:item/godbound_forge"
+    }
+  ]
+}

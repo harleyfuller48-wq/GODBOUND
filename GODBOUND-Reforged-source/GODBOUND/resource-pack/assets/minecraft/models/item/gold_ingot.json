@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:item/gold_ingot",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 2001
+      },
+      "model": "minecraft:item/godbound_solaris"
+    }
+  ]
+}

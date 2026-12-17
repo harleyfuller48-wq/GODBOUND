@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:item/amethyst_cluster",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1008
+      },
+      "model": "minecraft:item/godbound_oracle"
+    }
+  ]
+}
